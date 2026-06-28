@@ -18,11 +18,6 @@ from a 173-commit, 5-branch, multi-model campaign that targeted a custom-engine,
 360-jiagu-packed Flutter app. Every technique here was paid for in real dead-ends —
 learn from them.
 
-> ⚖️ **Scope & ethics.** Use this for software you own or are authorized to analyze:
-> recovering your own lost source, interoperability/compatibility research, security
-> auditing, CTF, and education. Frame the work in neutral engineering terms (see
-> [references/10-collaboration.md](references/10-collaboration.md) §4).
-
 ## When to use this skill
 
 Activate when the user is working with an **APK** or its internals and wants to:

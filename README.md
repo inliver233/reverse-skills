@@ -8,9 +8,6 @@ custom-engine, 360-jiagu-packed Flutter app, 173 commits across 5 branches, buil
 multi-model collaboration) into a **download-and-use** methodology toolkit: playbooks,
 reusable Python scripts, and copy-paste templates.
 
-> ⚖️ For software you own or are authorized to analyze — recovering your own lost source,
-> interoperability/compatibility research, security auditing, CTF, and education.
-
 ---
 
 ## What's inside
@@ -91,12 +88,6 @@ you and fall back to stdlib-only behavior where possible.
 - **Packer (360 jiagu)** handling — knowing when *not* to repack.
 - **Dynamic analysis with Frida** — and knowing why houdini emulators are a dead end.
 - **Multi-model collaboration** — handing off a long RE task across sessions/agents.
-
-## What this skill is NOT
-
-- It will not crack DRM, defeat license/payment server-side checks, or help pirate.
-- It is a methodology + tooling accelerator for legitimate analysis. The operator is
-  responsible for authorization.
 
 ## How the skill was built
 
